@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exams - Limko Excels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="exams-page">
+    <div class="exams-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Examiner</h2>
+            <nav>
+                <ul>
+                    <li><a href="examiner-dashboard.html">Dashboard</a></li>
+                    <li><a href="#" class="active" data-section="exam-management">Exam Management</a></li>
+                    <li><a href="#" data-section="question-bank">Question Bank</a></li>
+                    <li><a href="examiner-results.html">Results</a></li>
+                    <li><a href="#" class="logout">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Header -->
+        <header class="exams-header">
+            <h1>Limko <span style="color: var(--color-primary);">Excels</span></h1>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-exams">
+            <!-- Exam Management Section -->
+            <div class="exams-content-container" id="exam-management-section">
+                <h2>Exam Management</h2>
+                
+                <!-- Create Exam Form -->
+                <div class="create-exam-form">
+                    <h3>Create New Exam</h3>
+                    <form id="exam-form">
+                        <div class="form-group">
+                            <label for="exam-subject">Subject</label>
+                            <input type="text" id="exam-subject" class="field" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="exam-title">Title</label>
+                            <input type="text" id="exam-title" class="field" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="exam-marks">Marks</label>
+                                <input type="number" id="exam-marks" class="field" min="1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="exam-duration">Duration (minutes)</label>
+                                <input type="number" id="exam-duration" class="field" min="1" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn">Create Exam</button>
+                    </form>
+                </div>
+
+                <!-- Exams List -->
+                <div class="exams-list">
+                    <h3>Existing Exams</h3>
+                    <div id="exams-list-container">
+                        <!-- Exams will be dynamically added here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question Bank Section -->
+            <div class="exams-content-container" id="question-bank-section" style="display: none;">
+                <h2>Question Bank</h2>
+                
+                <!-- Create Question Form -->
+                <div class="create-question-form">
+                    <h3>Create New Question</h3>
+                    <form id="question-form">
+                        <div class="form-group">
+                            <label for="question-text">Question</label>
+                            <textarea id="question-text" class="field" rows="3" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="question-subject">Subject</label>
+                            <input type="text" id="question-subject" class="field" required>
+                        </div>
+                        <div class="options-group">
+                            <label>Options (Select the correct answer)</label>
+                            <div class="option-item">
+                                <input type="radio" name="correct-answer" value="option1" id="correct-option1" required>
+                                <input type="text" id="option1" class="field option-input" placeholder="Option 1" required>
+                            </div>
+                            <div class="option-item">
+                                <input type="radio" name="correct-answer" value="option2" id="correct-option2" required>
+                                <input type="text" id="option2" class="field option-input" placeholder="Option 2" required>
+                            </div>
+                            <div class="option-item">
+                                <input type="radio" name="correct-answer" value="option3" id="correct-option3" required>
+                                <input type="text" id="option3" class="field option-input" placeholder="Option 3" required>
+                            </div>
+                            <div class="option-item">
+                                <input type="radio" name="correct-answer" value="option4" id="correct-option4" required>
+                                <input type="text" id="option4" class="field option-input" placeholder="Option 4" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn">Add Question</button>
+                    </form>
+                </div>
+
+                <!-- Questions List -->
+                <div class="questions-list">
+                    <h3>Existing Questions</h3>
+                    <div id="questions-list-container">
+                        <!-- Questions will be dynamically added here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="api-utils.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

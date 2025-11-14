@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Limko Excels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="admin-dashboard">
+    <div class="admin-container">
+        <!-- Header -->
+        <header class="admin-header">
+            <h1>Limko <span style="color: var(--color-primary);">Excels</span></h1>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Admin</h2>
+            <nav>
+                <ul>
+                    <li><a href="admin-dashboard.html" class="active">Dashboard</a></li>
+                    <li><a href="admin-users.html">Users</a></li>
+                    <li><a href="admin-subjects.html">Subjects</a></li>
+                    <li><a href="admin-exams.html">Exams</a></li>
+                    <li><a href="#" class="logout">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-admin">
+
+            <div class="student-count">
+                <h3>Student</h3>
+                <div class="count-number" id="studentCount">0</div>
+            </div>
+
+            <div class="examiners-count">
+                <h3>Examiner</h3>
+                <div class="count-number" id="examinerCount">0</div>
+            </div>
+
+            <div class="subjects-exams-container">
+                <div class="subjects-section">
+                    <h2>Subjects</h2>
+                    <div class="subjects-content">
+                        <!-- Subjects will be dynamically added here -->
+                    </div>
+                </div>
+
+                <div class="exams-section-admin">
+                    <h2>Exams</h2>
+                    <div class="exams-content-admin">
+                        <!-- Exams will be dynamically added here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="api-utils.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

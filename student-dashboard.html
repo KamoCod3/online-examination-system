@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Limko Excels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="student-dashboard">
+    <div class="student-container">
+        <!-- sidebar -->
+        <aside class="sidebar">
+            <h2>Student</h2>
+            <nav>
+                <ul>
+                    <li><a href="student-dashboard.html" class="active">Dashboard</a></li>
+                    <li><a href="student-exams.html">Available Exams</a></li>
+                    <li><a href="student-results.html">Results</a></li>
+                    <li><a href="student-profile.html">Profile</a></li>
+                    <li><a href="#" class="logout">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- main content -->
+        <main class="main-student">
+            <header>
+                <h1>Limko <span style="color: var(--color-primary);">Excels</span></h1>
+                <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+                </button>
+                
+            </header>
+
+            <a href="student-profile.html" style="text-decoration: none; color: inherit;">
+                <div class="profile-card" style="cursor: pointer;">
+                    <div class="profile-avatar">
+                        <img src="Images/Profile_pic.png" alt="Profile pic" width="100%">
+                    </div>
+                    <h3>Username</h3>
+                    <p>example@gmail.com</p>
+                </div>
+            </a>
+
+            <div class="results-section">
+                <h3>Results</h3> 
+                <div class="results-content" id="results-content">
+                    <!-- results loaded here -->
+                </div>
+            </div>
+
+            <div class="exams-section">
+                <h2>Available exams</h2>
+
+                <div class="exams-content" id="exams-content">
+                    <!-- exams loaded here -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- exam modal -->
+    <div id="exam-modal" class="exam-modal-container" style="display: none;">
+        <div class="exam-modal">
+            <div class="exam-modal-header">
+                <h2 id="exam-modal-title">Exam</h2>
+                <img src="icons/close.png" alt="close" class="close-exam-modal" height="24px">
+            </div>
+            <div class="exam-modal-content">
+                <div id="exam-info" class="exam-info">
+                    <p><strong>Subject:</strong> <span id="exam-subject"></span></p>
+                    <p><strong>Title:</strong> <span id="exam-title"></span></p>
+                    <p><strong>Duration:</strong> <span id="exam-duration"></span></p>
+                    <p><strong>Total Marks:</strong> <span id="exam-marks"></span></p>
+                    <button id="start-exam-btn" class="start-exam-btn">Start Exam</button>
+                </div>
+                <div id="exam-questions-container" style="display: none;">
+                    <form id="exam-form">
+                        <div id="questions-list"></div>
+                        <div class="exam-actions">
+                            <button type="button" id="submit-exam-btn" class="submit-exam-btn">Submit Exam</button>
+                        </div>
+                    </form>
+                </div>
+                <div id="exam-results" style="display: none;">
+                    <h3>Exam Results</h3>
+                    <div id="results-content-modal"></div>
+                    <button id="close-exam-results" class="close-exam-results-btn">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="api-utils.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

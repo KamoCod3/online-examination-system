@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Limko Excels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body-registration">
+    <main class="main-registraion">
+        <section class="modal registration-modal" style="height:auto; margin:2rem auto;">
+            <div class="modal-header">
+                <h2>Create <span class="highlight">Account</span></h2>
+            </div>
+            <form id="registration-form">
+                <div class="form__items-container">
+                    <div class="info-items">
+                        <label for="registerRole">Role</label>
+                        <select id="registerRole" class="field">
+                            <option>Student</option>
+                            <option>Examiner</option>
+                            <option>Admin</option>
+                        </select>
+                    </div>
+                    <div class="info-items">
+                        <label for="registerUsername">Username</label>
+                        <input type="text" id="registerUsername" class="field" autocomplete="username">
+                    </div>
+                    <div class="info-items">
+                        <label for="registerEmail">Email</label>
+                        <input type="email" id="registerEmail" class="field" autocomplete="email">
+                    </div>
+                    <div class="info-items">
+                        <label for="registerPassword">Password</label>
+                        <input type="password" id="registerPassword" class="field" autocomplete="new-password">
+                    </div>
+                    <div class="info-items">
+                        <label for="registerConfirm">Confirm Password</label>
+                        <input type="password" id="registerConfirm" class="field" autocomplete="new-password">
+                    </div>
+                    <div>
+                        <button type="submit" id="submitRegister">Register</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="api-utils.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limko Excels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="body-home">
+    <main class="main-home">
+        <section class="home-description">
+            <img id="hero-image" src="Images/a-minimalist-illustration-of-a-person.jpeg" alt="Hero-image">
+            <h2>ONLINE EXAMINATION SYSTEM</h2>
+            <p>This website enables examiners to set questions for students</p>
+            <p>Exams and tests can be set and taken here</p>
+        </section>
+
+        <section class="home__user-selection">
+            <div class="home-user-selection-header selection-item">
+            <h2>Limko <span class="highlight">Excels</span></h2>
+            <p>What are you?</p>
+            </div>
+            <div class="image-container selection-item">
+                <img id="img1" src="Images/a-minimalistic-illustration-of-a-student.jpeg" alt="illustration-of-a-student">
+                <img id="img2" src="Images/a-minimalistic-illustration-of-a-teacher.png" alt="illustration-of-a-teacher">
+                <img id="img3" src="Images/a-minimalistic-illustration-of-an-admin.png" alt="illustration-of-an-admin">
+            </div>
+            <div class="home-buttons-container selection-item">
+            <button data-target="img1" class="home-button" id="studentButton">STUDENT</button>
+            <button data-target="img2" class="home-button" id="ExaminerButton">EXAMINERS</button>
+            <button data-target="img3" class="home-button" id="adminButton">ADMIN</button>
+            </div>
+        </section>
+
+    <section id="modal-container" class="modal-container">
+        <div class="modal">
+            <div class="modal-header">
+            <h2>Student <span class="highlight">info</span></h2>
+            <img src="icons/close.png" alt="close button" height="24px" id="closeModal">
+            </div>
+            <form action="">
+                <div class="form__items-container">
+
+                <div class="info-items">
+                <label for="studentEmail">Email</label>
+                <input type="email" id="studentEmail" class="field">
+                </div>
+
+                <div class="info-items">
+                <label for="studentPassword">Password</label>
+                <input type="password" id="studentPassword" class="field">
+                </div>
+                <div>
+                    <button type="button" class="login" data-role="Student">Login</button><br>
+                    <p style="display: inline;" >Don't have an account?</p>
+                    <button type="button" class="registerBtn" data-role="Student">Register</button>
+                    
+                </div>
+                </div>
+            </form>
+        </div>
+    </section>
+    <!-- Lecturer Modal -->
+<section id="lecturer-modal-container" class="modal-container">
+    <div class="modal">
+        <div class="modal-header">
+            <h2>Examiner <span class="highlight">Login</span></h2>
+            <img src="icons/close.png" alt="close" class="closeModal" height="24px">
+        </div>
+        <form>
+            <div class="form__items-container">
+                <div class="info-items">
+                <label for="lecturerEmail">Email</label>
+                <input type="email" id="lecturerEmail" class="field">
+                </div>
+                
+                <div class="info-items">
+                    <label for="lecturerPassword">Password</label>
+                    <input type="password" id="lecturerPassword" class="field">
+                </div>
+                <div>
+                    <button type="button" class="login" data-role="Examiner">Login</button><br>
+                    <p style="display: inline;">Don't have an account?</p>
+                    <button type="button" class="registerBtn" data-role="Examiner">Register</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>
+
+<!-- Admin Modal -->
+<section id="admin-modal-container" class="modal-container">
+    <div class="modal">
+        <div class="modal-header">
+            <h2>Admin <span class="highlight">Login</span></h2>
+            <img src="icons/close.png" alt="close" class="closeModal" height="24px">
+        </div>
+        <form>
+            <div class="form__items-container">
+                <div class="info-items">
+                    <label for="adminEmail">Email</label>
+                    <input type="email" id="adminEmail" class="field">
+                </div>
+                <div class="info-items">
+                    <label for="adminPassword">Password</label>
+                    <input type="password" id="adminPassword" class="field">
+                </div>
+                <div>
+                    <button type="button" class="login" data-role="Admin">Login</button><br>
+                    <p style="display: inline;" >Don't have an account?</p>
+                    <button type="button" class="registerBtn" data-role="Admin">Register</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>
+
+<!-- Unified Register Modal -->
+<section id="register-modal-container" class="modal-container">
+    <div class="modal">
+        <div class="modal-header">
+            <h2>Create <span class="highlight">Account</span></h2>
+            <img src="icons/close.png" alt="close" class="closeModal" height="24px">
+        </div>
+        <form>
+            <div class="form__items-container">
+                <div class="info-items">
+                    <label for="registerRole">Role</label>
+                    <select id="registerRole" class="field">
+                        <option>Student</option>
+                        <option>Examiner</option>
+                        <option>Admin</option>
+                    </select>
+                </div>
+                <div class="info-items">
+                    <label for="registerUsername">Username</label>
+                    <input type="text" id="registerUsername" class="field">
+                </div>
+                <div class="info-items">
+                    <label for="registerEmail">Email</label>
+                    <input type="email" id="registerEmail" class="field">
+                </div>
+                <div class="info-items">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" class="field">
+                </div>
+                <div class="info-items">
+                    <label for="registerConfirm">Confirm Password</label>
+                    <input type="password" id="registerConfirm" class="field">
+                </div>
+                <div>
+                    <button type="submit" id="submitRegister">Register</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>
+    </main>
+    <script src="api-utils.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

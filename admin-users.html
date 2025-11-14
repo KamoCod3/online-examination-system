@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users Management - Limko Excels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="admin-users">
+    <div class="admin-container">
+        <!-- Header -->
+        <header class="admin-header">
+            <h1>Limko <span style="color: var(--color-primary);">Excels</span></h1>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Admin</h2>
+            <nav>
+                <ul>
+                    <li><a href="admin-dashboard.html">Dashboard</a></li>
+                    <li><a href="admin-users.html" class="active">Users</a></li>
+                    <li><a href="admin-subjects.html">Subjects</a></li>
+                    <li><a href="admin-exams.html">Exams</a></li>
+                    <li><a href="#" class="logout">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-admin">
+            <div class="users-page-content">
+                <h2>Users Management</h2>
+                <div id="users-container" class="users-list-container">
+                    <!-- Users will be dynamically loaded here -->
+                    <div class="empty-state">
+                        <p>No users registered yet.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="api-utils.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

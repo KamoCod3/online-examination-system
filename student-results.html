@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results - Limko Excels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="student-results">
+    <div class="student-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Student</h2>
+            <nav>
+                <ul>
+                    <li><a href="student-dashboard.html">Dashboard</a></li>
+                    <li><a href="student-exams.html">Available Exams</a></li>
+                    <li><a href="student-results.html" class="active">Results</a></li>
+                    <li><a href="student-profile.html">Profile</a></li>
+                    <li><a href="#" class="logout">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-student">
+            <header>
+                <h1>Limko <span style="color: var(--color-primary);">Excels</span></h1>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </header>
+
+            <div class="results-page-content">
+                <h2>Your Results</h2>
+                <div id="results-list-container" class="results-list-container">
+                    <!-- Results will be dynamically loaded here -->
+                    <div class="empty-state">
+                        <p>You have not completed any examinations yet.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="api-utils.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+

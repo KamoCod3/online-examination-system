@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subjects Management - Limko Excels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="admin-subjects">
+    <div class="admin-container">
+        <!-- Header -->
+        <header class="admin-header">
+            <h1>Limko <span style="color: var(--color-primary);">Excels</span></h1>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Admin</h2>
+            <nav>
+                <ul>
+                    <li><a href="admin-dashboard.html">Dashboard</a></li>
+                    <li><a href="admin-users.html">Users</a></li>
+                    <li><a href="admin-subjects.html" class="active">Subjects</a></li>
+                    <li><a href="admin-exams.html">Exams</a></li>
+                    <li><a href="#" class="logout">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-admin">
+            <div class="subjects-page-content">
+                <h2>Subjects Management</h2>
+                
+                <!-- Add Subject Form -->
+                <div class="add-subject-form">
+                    <h3>Add New Subject</h3>
+                    <form id="add-subject-form">
+                        <div class="form-group">
+                            <label for="subject-name">Subject Name</label>
+                            <input type="text" id="subject-name" class="field" placeholder="e.g., Mathematics, Physics" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Add Subject</button>
+                    </form>
+                </div>
+
+                <!-- Subjects List -->
+                <div id="subjects-container" class="subjects-list-container">
+                    <!-- Subjects will be dynamically loaded here -->
+                    <div class="empty-state">
+                        <p>No subjects created yet.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="api-utils.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
